@@ -1,16 +1,59 @@
-# React + Vite
+# DevFlow – Task Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive task management dashboard
+built with React and JavaScript.
 
-Currently, two official plugins are available:
+DevFlow helps users organize tasks, monitor progress,
+and manage their daily development activities through
+a clean and user-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+DevFlow is a frontend-based task management application
+designed to demonstrate modern web development concepts.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application provides a centralized dashboard to
+view task statistics, manage tasks, and track project
+activities.
 
-## Expanding the Oxlint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Interactive dashboard
+- Create new tasks
+- Update task status
+- Delete tasks
+- Search tasks by keyword
+- Filter tasks by status
+- Filter tasks by priority
+- Task statistics overview
+- Project progress visualization
+- Responsive user interface
+
+## Technologies Used
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+- Git
+- GitHub
+
+## Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+1. Clone the repository.
+
+```bash
+git clone https://github.com/Ravindu-003/DevFlow-Task-Management-System.git
